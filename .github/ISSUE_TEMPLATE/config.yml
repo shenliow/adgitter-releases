@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Free edition source code / 免費版原始碼
+    url: https://github.com/shenliow/adgitter-oss
+    about: The open-source free edition of ADGitter. / ADGitter 的開源免費版。

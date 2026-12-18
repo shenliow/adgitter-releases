@@ -1,0 +1,6 @@
+# ADGitter's own per-repository settings (written by the app when this folder is opened).
+adgitter.config.json
+
+# OS clutter.
+.DS_Store
+Thumbs.db
